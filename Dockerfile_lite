@@ -1,0 +1,23 @@
+# Lite Version Dockerfile - Open Source
+FROM python:3.10-alpine
+
+# Set working directory
+WORKDIR /app
+
+# Install system dependencies
+RUN apk add --no-cache gcc
+
+# Copy requirements first for better caching
+COPY requirements_lite.txt requirements.txt
+
+# Install python dependencies
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the application code
+COPY main_lite.py config.py .env ./
+
+# Expose the port
+EXPOSE 8000
+
+# Run the application
+CMD ["uvicorn", "main_lite:app", "--host", "0.0.0.0", "--port", "8000"]
