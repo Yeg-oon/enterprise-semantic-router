@@ -78,7 +78,7 @@ Stop paying GPT-4 prices for "Hello" messages.
 
 ### Get the Enterprise Edition
 - **Buy License**: [Contact Sales](mailto:sales@semanticrouter.com)
-- **Deploy Instantly**: [Try Live Enterprise Demo](https://semantic-router.fly.dev)
+- **Deploy Instantly**: [Try Live Enterprise Demo](https://semantic-router-enterprise.onrender.com)
 
 ---
 
