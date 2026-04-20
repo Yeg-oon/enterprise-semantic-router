@@ -77,8 +77,63 @@ Stop paying GPT-4 prices for "Hello" messages.
 | Docker Image | Build yourself | Pre-built & Hardened |
 
 ### Get the Enterprise Edition
-- **Buy License**: [Contact Sales](mailto:sales@semanticrouter.com)
-- **Deploy Instantly**: [Try Live Enterprise Demo](https://semantic-router-enterprise.onrender.com)
+
+#### 🚀 Live Demo
+**Try Enterprise Features**: [Live Demo](https://semantic-router-enterprise.onrender.com)
+
+#### 💰 Purchase Options
+
+**Option 1: Self-Hosted License**
+- **Price**: $50/month per instance
+- **Includes**: 
+  - Private Docker registry access
+  - Circuit breaker & metrics
+  - Priority email support
+  - Free updates for 1 year
+- **Purchase**: [Contact Sales](mailto:ye.alfredamara@gmail.com)
+
+**Option 2: Managed Service**
+- **Price**: $50/month + hosting fees
+- **Includes**:
+  - Fully managed deployment
+  - Automatic updates
+  - 24/7 monitoring
+  - White-label options
+- **Purchase**: [Contact Sales](mailto:ye.alfredamara@gmail.com)
+
+#### 🔐 Delivery Process
+1. **Contact**: Email ye.alfredamara@gmail.com
+2. **Payment**: Receive Stripe payment link ($50/month)
+3. **Access**: Get private GitHub repository access
+4. **Deploy**: Pull Enterprise Docker image
+5. **Support**: Priority email support included
+
+#### 📋 Installation (After Purchase)
+
+```bash
+# 1. Login to private registry
+docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
+
+# 2. Pull Enterprise image
+docker pull ghcr.io/Yeg-oon/enterprise-router-distribution:latest
+
+# 3. Run with your API keys
+docker run -d \
+  -p 8000:8000 \
+  -e OPENAI_API_KEY=sk-proj-YOUR_KEY \
+  -e LOCAL_LLM_URL=http://host.docker.internal:11434/v1 \
+  --name semantic-router-prod \
+  ghcr.io/Yeg-oon/enterprise-router-distribution:latest
+```
+
+#### 🎯 Enterprise Features
+- ✅ **Circuit Breaker**: Automatic failover protection
+- ✅ **Prometheus Metrics**: `/metrics` endpoint
+- ✅ **Rate Limiting**: 100 requests/minute per IP
+- ✅ **Structured Logging**: JSON format with request tracing
+- ✅ **X-Router-Path Header**: For audit trails
+- ✅ **Priority Support**: Direct email access
+- ✅ **Private Registry**: Secure delivery via GitHub Container Registry
 
 ---
 
