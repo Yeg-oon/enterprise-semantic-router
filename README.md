@@ -252,7 +252,7 @@ GET /metrics
 
 ## Live Demo
 
-**Try the Enterprise Version**: [https://semantic-router.fly.dev](https://semantic-router.fly.dev)
+**Try the Enterprise Version**: [https://semantic-router-enterprise.onrender.com](https://semantic-router-enterprise.onrender.com)
 
 *Note: Demo may be rate-limited to prevent abuse*
 
